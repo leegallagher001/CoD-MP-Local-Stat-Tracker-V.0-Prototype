@@ -108,6 +108,46 @@ function newGame() {
 
     // button functionality
 
+    yesBtn.onclick = function saveEntry() {
+        // Send the reviewed match as JSON to the local server.
+        fetch("http://localhost:3000/match-entries", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                player: `${newEntryPlayer}`,
+                game: `${newEntryGame}`,
+                map: `${newEntryMap}`,
+                gamemode: `${newEntryGameMode}`,
+                score: `${newEntryScore}`,
+                kills: `${newEntryKills}`,
+                deaths: `${newEntryDeaths}`,
+                kdratio: `${newEntryKDRatio}`,
+                winloss: `${newEntryWinLoss}`
+            })
+        })
+            .then(response => {
+                // Treat non-success HTTP responses as failed saves.
+                if (!response.ok) {
+                    throw new Error(`Save failed: ${response.status}`);
+                }
+                // Parse the server's JSON response before continuing.
+                return response.json();
+            })
+            .then(data => {
+                console.log("Created:", data);
+                // Return to the form only after the server confirms the save.
+                entryReview.style.display = 'none';
+                newEntryFormContainer.style.display = 'inline-block';
+            })
+            .catch(error => {
+                // Keep the review visible so the user can retry after a failure.
+                console.error("Could not save entry:", error);
+                window.alert("The entry could not be saved.");
+            });
+    }
+
     noBtn.onclick = function declineEntry() {
         entryReview.style.display = 'none';
         newEntryFormContainer.style.display = 'inline-block';

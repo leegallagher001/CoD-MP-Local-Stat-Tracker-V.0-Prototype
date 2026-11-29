@@ -1,0 +1,29 @@
+{
+  "match-entries": [
+    {
+      "player": "Lee",
+      "game": "BO1",
+      "map": "Nuketown",
+      "gamemode": "TDM",
+      "score": "5000",
+      "kills": "50",
+      "deaths": "40",
+      "kdratio": "1.25",
+      "winloss": "win",
+      "id": "lWXvgbB-B44"
+    },
+    {
+      "player": "Keira",
+      "game": "BO1",
+      "map": "Nuketown",
+      "gamemode": "TDM",
+      "score": "7000",
+      "kills": "70",
+      "deaths": "70",
+      "kdratio": "1.00",
+      "winloss": "win",
+      "id": "ELuBDBFwomc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
