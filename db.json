@@ -23,6 +23,30 @@
       "kdratio": "1.00",
       "winloss": "win",
       "id": "ELuBDBFwomc"
+    },
+    {
+      "player": "Mark",
+      "game": "BO1",
+      "map": "Nuketown",
+      "gamemode": "TDM",
+      "score": "3500",
+      "kills": "35",
+      "deaths": "35",
+      "kdratio": "1.00",
+      "winloss": "loss",
+      "id": "OQ5hmZJNjlo"
+    },
+    {
+      "player": "Quinn",
+      "game": "BO2",
+      "map": "Nuketown",
+      "gamemode": "TDM",
+      "score": "9000",
+      "kills": "90",
+      "deaths": "45",
+      "kdratio": "2.00",
+      "winloss": "win",
+      "id": "II4j5IgW55U"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

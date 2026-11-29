@@ -109,9 +109,10 @@ function newGame() {
     // button functionality
 
     yesBtn.onclick = function saveEntry() {
+        // For testing purposes, need to have page loaded through Live Server in VS Code rather than opening the index.html page directly
         // Send the reviewed match as JSON to the local server.
-        fetch("http://localhost:3000/match-entries", {
-            method: "POST",
+        fetch("http://localhost:3000/match-entries", { // adds new entries into the "match-entries" key
+            method: "POST", // specifies that a new entry is POST into the db.json file
             headers: {
                 "Content-Type": "application/json"
             },
