@@ -25,6 +25,18 @@ fetch("http://localhost:3000/match-entries", {
     // Log the entries to the browser console until the page's entry display
     // is implemented.
     console.log("Retrieved entries:", data);
+
+    const savedEntries = document.getElementById("saved-entries");
+
+    data.forEach((savedEntry, index) => {
+        const matchEntry = document.createElement("div");
+
+        let matchEntryTestMessage = document.createElement("h4");
+        matchEntryTestMessage.innerText = `This Is Entry ${index}`;
+        matchEntry.appendChild(matchEntryTestMessage);
+
+        savedEntries.appendChild(matchEntry)
+    })
   })
   // If the request or any earlier response step fails, log a clear error.
   .catch(err => console.error("Error:", err));
