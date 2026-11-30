@@ -47,6 +47,18 @@
       "kdratio": "2.00",
       "winloss": "win",
       "id": "II4j5IgW55U"
+    },
+    {
+      "player": "Lee",
+      "game": "BO1",
+      "map": "Firing Range",
+      "gamemode": "TDM",
+      "score": "4600",
+      "kills": "46",
+      "deaths": "23",
+      "kdratio": "2.00",
+      "winloss": "win",
+      "id": "8OWkIdn71cE"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

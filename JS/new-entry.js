@@ -1,3 +1,5 @@
+// ENTER NEW MATCH DATA (new-entry.html)
+
 const newGameButton = document.getElementById("new-game-button");
 
 const newEntryFormContainer = document.getElementById("new-entry-form-container");
