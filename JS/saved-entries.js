@@ -30,10 +30,28 @@ fetch("http://localhost:3000/match-entries", {
 
     data.forEach((savedEntry, index) => {
         const matchEntry = document.createElement("div");
+        matchEntry.setAttribute('id', 'match-entry');
+        matchEntry.style.display = "inline-block";
+        matchEntry.style.width = "100%";
+        matchEntry.style.textAlign = "left";
+        matchEntry.style.marginBottom = "10px";
+        matchEntry.style.backgroundColor = "black";
+        matchEntry.style.color = "darkorange";
+        matchEntry.style.borderRadius = "25px";
 
-        let matchEntryTestMessage = document.createElement("h4");
-        matchEntryTestMessage.innerText = `This Is Entry ${index}`;
-        matchEntry.appendChild(matchEntryTestMessage);
+        let matchEntryData = document.createElement("h4");
+        matchEntryData.innerText = `Player: ${savedEntry.player}
+                                    Game: ${savedEntry.game}
+                                    Map: ${savedEntry.map}
+                                    Game Mode: ${savedEntry.gamemode}
+                                    Score: ${savedEntry.score}
+                                    Kills/Elims: ${savedEntry.kills}
+                                    Deaths: ${savedEntry.deaths}
+                                    K/D Ratio: ${savedEntry.kdratio}
+                                    Result: ${savedEntry.winloss}`;
+        
+        matchEntryData.style.marginLeft = "10px";
+        matchEntry.appendChild(matchEntryData);
 
         savedEntries.appendChild(matchEntry)
     })

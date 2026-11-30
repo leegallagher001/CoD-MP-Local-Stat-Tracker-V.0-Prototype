@@ -97,7 +97,6 @@ main {
 #saved-entries-container {
     display: inline-block;
     width: 100%;
-    background-color: black;
     border-radius: 25px;
 }
 
